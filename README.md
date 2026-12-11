@@ -8,6 +8,10 @@ Product with Attitude is a bestselling AI newsletter for experienced professiona
 
 ---
 
+## Latest from Product with Attitude
+
+- [Showcase 2026: Nobody Asks If They Can Build With AI Anymore](https://karozieminski.substack.com/p/showcase-nobody-asks-build-with-ai-2026) · Six 2026 trends, 40+ AI projects from a 26,000-builder community and the SPICE build-in-public method.
+
 ## How to get started building with AI
 
 Product with Attitude organizes everything around topic hubs and curated sections:
