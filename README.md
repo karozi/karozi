@@ -100,6 +100,7 @@ Claude Code, Perplexity, Replit, n8n, Notion, Figma, Python, JSON-LD, Schema.org
 
 - **Newsletter:** [Product with Attitude](https://karozieminski.substack.com/) 
 - **Portfolio:** [productwithattitude.com](https://productwithattitude.com)
+- **Claude:** [Karo’s Claude artifact showcase](https://claude.ai/u/karo)
 - **Sponsorships:** [Passionfroot](https://workspace.passionfroot.me/karo-z)
 - **Twitter/X:** [@ProductAttitude](https://x.com/ProductAttitude)
 - **LinkedIn:** [Karo Zieminski](https://www.linkedin.com/in/zieminski/)
