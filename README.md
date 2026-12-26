@@ -17,7 +17,7 @@ Product with Attitude is a bestselling AI newsletter for experienced professiona
 
 ## Latest skills
 
-- [Claude Skill: Sponsor Media Kit:](https://karozieminski.substack.com/p/claude-skill-sponsor-media-kit) · A Claude skill that turns newsletter audience data into consistent sponsorship-page and media-kit copy, flags missing facts and supports Passionfroot, Substack Creator Kit, Paved and Book a Sponsor.
+- [Claude Skill: Sponsor Media Kit:](https://karozieminski.substack.com/p/claude-skill-sponsor-media-kit) · A Claude skill that writes consistent sponsorship-page and media-kit copy using newsletter audience data, flags missing facts and supports Passionfroot, Substack Creator Kit, Paved and Book a Sponsor.
 
 ## How to get started building with AI
 
