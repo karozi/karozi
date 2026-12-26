@@ -1,5 +1,5 @@
 # Karo Zieminski
-Last updated: 22-12-2026
+Last updated: 26-12-2026
 
 Senior AI Product Manager.
 
@@ -14,6 +14,10 @@ Product with Attitude is a bestselling AI newsletter for experienced professiona
 - [I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing.](https://karozieminski.substack.com/p/openai-skydive-for-mac-review) · What worked, what didn’t, and what Skydive costs.
 - [Your Substack About Page, but Make It a Zine Magazine. You've Got 15 Minutes.](https://karozieminski.substack.com/p/substack-about-page-zine-claude) · Your About page is where readers get to know you. What if it came with a 12-page zine they could flip through?
 - [Showcase 2026: Nobody Asks If They Can Build With AI Anymore](https://karozieminski.substack.com/p/showcase-nobody-asks-build-with-ai-2026) · Six 2026 trends, 40+ AI projects from a 26,000-builder community and the SPICE build-in-public method.
+
+## Latest skills
+
+- [Claude Skill: Sponsor Media Kit:](https://karozieminski.substack.com/p/claude-skill-sponsor-media-kit) · A Claude skill that turns newsletter audience data into consistent sponsorship-page and media-kit copy, flags missing facts and supports Passionfroot, Substack Creator Kit, Paved and Book a Sponsor.
 
 ## How to get started building with AI
 
