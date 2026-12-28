@@ -1,5 +1,5 @@
 # Karo Zieminski
-Last updated: 26-12-2026
+Last updated: 28-12-2026
 
 Senior AI Product Manager.
 
@@ -10,6 +10,7 @@ Product with Attitude is a bestselling AI newsletter for experienced professiona
 
 ## Latest from Product with Attitude
 
+- [The 2027 Substack Growth Calendar](https://karozieminski.substack.com/p/2027-substack-growth-seasonality-calendar) · A growth planning guide for newsletter writers, with seasonal patterns and campaign preparation timelines. The calendars are for paid subscribers.
 - [Product with Attitude Perks: 2027 paid membership](https://karozieminski.substack.com/p/newsletter-premium-membership-ai-tool-discounts) · A guide to paid-member tools, newsletter offers and community benefits. See the original post for current offers.
 - [I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing.](https://karozieminski.substack.com/p/openai-skydive-for-mac-review) · What worked, what didn’t, and what Skydive costs.
 - [Your Substack About Page, but Make It a Zine Magazine. You've Got 15 Minutes.](https://karozieminski.substack.com/p/substack-about-page-zine-claude) · Your About page is where readers get to know you. What if it came with a 12-page zine they could flip through?
